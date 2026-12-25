@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Illustrated portrait of Angela wearing a sun hat and holding a camera">
+<circle cx="100" cy="100" r="98" fill="#14746F"/><circle cx="100" cy="100" r="98" fill="url(#g)"/>
+<defs><radialGradient id="g" cx=".3" cy=".25" r=".9"><stop offset="0" stop-color="#F4A261" stop-opacity=".55"/><stop offset="1" stop-color="#14746F" stop-opacity="0"/></radialGradient><clipPath id="c"><circle cx="100" cy="100" r="98"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path d="M48 200 C52 150 74 136 100 136 C126 136 148 150 152 200Z" fill="#FFF8F0"/>
+<path d="M68 72 C60 110 66 140 78 150 L122 150 C134 140 140 110 132 72Z" fill="#3b2418"/>
+<rect x="90" y="118" width="20" height="22" rx="8" fill="#a8704f"/>
+<ellipse cx="100" cy="96" rx="27" ry="31" fill="#b87b58"/>
+<path d="M72 88 C78 70 122 70 128 88 C120 80 84 80 72 88Z" fill="#3b2418"/>
+<ellipse cx="100" cy="72" rx="62" ry="13" fill="#F4A261"/>
+<path d="M70 72 C72 46 128 46 130 72Z" fill="#F4A261"/><rect x="70" y="64" width="60" height="7" fill="#0B4F6C"/>
+<circle cx="90" cy="97" r="3" fill="#1B262C"/><circle cx="110" cy="97" r="3" fill="#1B262C"/>
+<path d="M90 110 Q100 118 110 110" stroke="#1B262C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="74" y="150" width="52" height="34" rx="6" fill="#1B262C"/><rect x="88" y="145" width="16" height="8" rx="2" fill="#1B262C"/>
+<circle cx="100" cy="167" r="11" fill="#0B4F6C" stroke="#FFF8F0" stroke-width="3"/><circle cx="117" cy="157" r="2.5" fill="#F4A261"/>
+<path d="M74 155 L62 132 M126 155 L138 132" stroke="#1B262C" stroke-width="3"/>
+</g></svg>
