@@ -1,4 +1,4 @@
-/* Angela Travels: one script for all 16 pages */
+/* Angela Travels: menu, slideshow, filters, gallery and demo forms */
 (function () {
   "use strict";
   var root = document.documentElement;

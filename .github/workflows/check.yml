@@ -1,0 +1,24 @@
+name: check
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_HOST_AUTH_METHOD: trust }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: No secret keys in the repository
+        run: "! git grep -nE 'sb_secret_[A-Za-z0-9]|postgres(ql)?://[^ ]*:[^ ]*@' -- ':!.github'"
+      - run: npm ci && npm audit --audit-level=high && npx playwright install --with-deps chromium
+        working-directory: tests
+      - run: curl -sSfL https://github.com/PostgREST/postgrest/releases/download/v13.0.4/postgrest-v13.0.4-linux-static-x86-64.tar.xz | tar xJ -C /tmp
+      - run: bash tests/run.sh
+        env: { POSTGREST: /tmp/postgrest }

@@ -1,0 +1,2 @@
+/* Runs before the page is drawn, so the saved text size and colours do not flash. */
+try{var s=localStorage,d=document.documentElement,z=s.getItem("at-size");if(z&&z!=="normal")d.classList.add("text-"+z);var k=s.getItem("at-dark");if(k==="1"||(k===null&&matchMedia("(prefers-color-scheme: dark)").matches))d.classList.add("dark");if(s.getItem("at-contrast")==="1")d.classList.add("contrast")}catch(e){}
