@@ -1,7 +1,7 @@
 # State
 
 ## Done
-- Stage 1: folders, portrait, footer credit (Obed, Class 2026, as Obed asked), footer note, privacy text and FAQ answer.
+- Stage 1: folders, portrait, footer credit (Obed, 2026, as Obed asked), footer note, privacy text and FAQ answer.
 - Stages 2 and 4: tables, six destinations, access rules and functions are live in the Supabase project `angela-travels`.
 - Stages 3, 5, 6 and 7: every page is built.
 - Supabase sign-in settings: Confirm email off, anonymous sign-ins off, minimum password length 8.
